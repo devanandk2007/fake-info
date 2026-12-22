@@ -1,0 +1,6 @@
+{
+  "name": "ApexHack 2026",
+  "description": "University-level hackathon registration and participant management platform for individual and team entries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
